@@ -1,52 +1,10 @@
-
+<!-- one sheet, one frame: GitHub shows each image on its own, so every image draws its share of the frame;
+     rows are split by <br> with no spaces between images, and every row fills the column; phones get the same images, scaled -->
 <p align="center">
-  <picture>
-    <img
-      alt="Manish Pasula | AI Engineer | Generative AI Developer | Full-Stack Developer"
-      src="./assets/hero-dark.svg"
-      width="99.99%">
-  </picture>
-  <br>
-
-  <a href="https://github.com/mani0335">
-    <img alt="GitHub" src="./assets/links/github.svg" width="19%">
-  </a><a href="https://www.linkedin.com/in/manish-pasula14123/">
-    <img alt="LinkedIn" src="./assets/links/linkedin.svg" width="19%">
-  </a>
-
-  <br>
-
-  <a href="https://github.com/mani0335">
-    <img alt="GitHub Projects" src="./assets/projects/github.svg" width="33%">
-  </a><a href="https://github.com/mani0335">
-    <img alt="AI Projects" src="./assets/projects/ai-projects.svg" width="33%">
-  </a><a href="https://github.com/mani0335/Manish-Life-Care">
-    <img alt="Healthcare AI Project" src="./assets/projects/healthcare.svg" width="33%">
-  </a>
-
-  <br>
-
-  <a href="https://github.com/mani0335/PINIT-DNA">
-    <img alt="PINIT DNA" src="./assets/projects/pinit-dna.svg" width="33%">
-  </a><a href="https://github.com/mani0335/PINIT-X-INSURE">
-    <img alt="PINIT X Insure" src="./assets/projects/pinit-insure.svg" width="33%">
-  </a><a href="https://github.com/mani0335">
-    <img alt="More Projects" src="./assets/projects/more.svg" width="33%">
-  </a>
-
-  <br>
-
-  <img
-    alt="GitHub Contribution Activity"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=mani0335&theme=github-compact&hide_border=true"
-    width="99.99%">
-</p>
-
----
-
-<h3 align="center">Manish Pasula | AI Engineer</h3>
-
-<p align="center">
-  Building intelligent applications with Generative AI, LLMs,
-  RAG, Multi-Agent Systems, Python and Cloud Technologies.
+<picture><img alt="Kedhareswer Naidu, AI Engineer and Full-Stack Developer, India. ASCII portrait with the text: I build LLM apps, RAG pipelines and computer vision, and ship them full-stack. Software Developer at DiligenceVault. #1 of 1,186 authors on 21st.dev. Open to AI research collaborations." src="./assets/hero-dark.svg" width="99.99%"></picture><br>
+<a href="https://kedhar.pages.dev"><picture><img alt="kedhar.pages.dev" src="./assets/links/site.svg" width="19.81%"></picture></a><a href="https://21st.dev/@kedhareswer"><picture><img alt="21st.dev" src="./assets/links/21st.svg" width="9.86%"></picture></a><a href="https://linkedin.com/in/kedhareswernaidu"><picture><img alt="LinkedIn" src="./assets/links/linkedin.svg" width="9.86%"></picture></a><a href="https://www.linkedin.com/in/manish-pasula14123/"><picture><img alt="Kaggle" src="./assets/links/kaggle.svg" width="60.44%"></picture></a><br>
+<a href="https://21st.dev/@kedhareswer"><img alt="21st.dev catalog: 118 free React components, #1 of 1,186 authors" src="./assets/projects/21st.svg" width="33.1%"></a><a href="https://github.com/Kedhareswer/Agent-desk"><img alt="Agent Desk: hold Ctrl+Alt, speak, let go. A voice-first AI assistant for Windows" src="./assets/projects/agentdesk.svg" width="33.1%"></a><a href="https://llm-chess-agentic.vercel.app/"><img alt="LLM Agentic Chess: LLMs play validated chess, rated by ELO" src="./assets/projects/chess.svg" width="33.76%"></a><br>
+<a href="https://thesisflow-ai.vercel.app/"><img alt="ThesisFlow-AI: cited AI chat, literature discovery, team planning" src="./assets/projects/thesisflow.svg" width="33.1%"></a><a href="https://kedhar.pages.dev"><img alt="kedhar.pages.dev: work reel, case studies, a chatbot that answers as me" src="./assets/projects/portfolio.svg" width="33.1%"></a><a href="https://github.com/Kedhareswer/QuantumPDF_ChatApp_VectorDB"><img alt="QuantumPDF: chat with documents, hybrid search, citations" src="./assets/projects/quantumpdf.svg" width="33.76%"></a><br>
+<picture><img alt="Trophies: all-time commits, pull requests, public repos, stars, followers and years on GitHub, each with a rank." src="./assets/trophies-dark.svg" width="99.99%"></picture><br>
+<picture><img alt="Activity: GitHub contributions over the last year as a grid of orange blocks, with the total, active days, streaks, public repos and stars." src="./assets/training-dark.svg" width="99.99%"></picture>
 </p>
